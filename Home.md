@@ -1,0 +1,1 @@
+HTML/CSS/JS project for a responsive website using only these structures.
