@@ -1,62 +1,39 @@
-# WidgetMart Project HTML CSS JS
+# WidgetMart
 
-[![Build](https://img.shields.io/github/actions/workflow/status/dawidolko/WidgetMart-Project-HTML-CSS-JS/Build.yml?label=build&logo=github)](https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS/actions)
-[![License](https://img.shields.io/github/license/dawidolko/WidgetMart-Project-HTML-CSS-JS)](https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS/blob/main/LICENSE)
-[![Stars](https://img.shields.io/github/stars/dawidolko/WidgetMart-Project-HTML-CSS-JS?style=social)](https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS/stargazers)
+WidgetMart is a responsive shop front built with plain HTML, CSS and JavaScript, with no framework and no backend. It was made as a university project for an internet technologies course: the cart, theme, cookie consent, appointment time and weather search history are all kept in the browser's `localStorage`.
 
-## Overview
+**Live demo:** https://projekt2.dawidolko.pl
 
-A fully functional e-commerce website for selling widgets and gadgets, built with vanilla HTML, CSS, and JavaScript. This project features a complete shopping experience including product catalog, shopping cart, checkout process, and interactive user interface elements.
+## Features
 
-### Key Features
+- Nine pages: home, product, gallery, cart, services, about, FAQ, contact and privacy (plus `404.html`)
+- Cart in `localStorage` with add, list, remove, a header counter and a checkout form validated in JavaScript (no payment, no backend)
+- Weather panel on the home page: current weather, UV index and forecast from the OpenWeatherMap API, with a list of searched cities
+- Chat-style side panel that fetches a random quote from `dummyjson.com`
+- Light and dark theme, remembered between visits
+- Live clock and an appointment-time picker that remembers the chosen time
+- Cookie banner that stays dismissed, animated logo
+- Accessibility panel (text size, contrast, font, motion) on every page
 
-- 🛒 **Shopping Cart** - Add, remove, and update product quantities
-- 📦 **Product Catalog** - Browse and filter products
-- 🔍 **Search Functionality** - Find products quickly
-- 💳 **Checkout Process** - Complete purchase flow
-- 📱 **Responsive Design** - Works on all devices
-- ⭐ **Product Reviews** - Customer ratings and feedback
-- 🎨 **Modern UI/UX** - Clean and intuitive interface
-- ⚡ **Dynamic Content** - JavaScript-powered interactivity
+## Tech stack
 
-## Technology Stack
+- HTML5 and CSS3, one stylesheet per page in `css/`
+- Vanilla JavaScript in `js/`; `app.js` is loaded as an ES module
+- External APIs: OpenWeatherMap, dummyjson.com quotes
+- No package.json and no build step
+- Course extras: a KSS style guide in `kss/` and JSDoc 4.0.2 output in `jsDoc1/out` and `jsDoc2/out`
 
-- **HTML5** - Markup structure
-- **CSS3** - Styling and animations
-- **JavaScript** - Interactive functionality
-- **Local Storage** - Cart data persistence
-- **Responsive Design** - Mobile-first approach
+## Documentation
 
-## Project Structure
+- [README_POLISH.md](https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS/blob/main/README_POLISH.md) - the original Polish project description
+- [docs/Documentatnion.pdf](https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS/blob/main/docs/Documentatnion.pdf) - course documentation
 
-```
-WidgetMart-Project-HTML-CSS-JS/
-├── html/
-├── css/
-├── js/
-├── images/
-├── assets/
-└── README.md
-```
+Licence: MIT ([LICENSE](https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS/blob/main/LICENSE)).
 
-## Quick Start
+## Pages
 
-```bash
-# Clone repository
-git clone https://github.com/dawidolko/WidgetMart-Project-HTML-CSS-JS.git
-
-# Navigate to project
-cd WidgetMart-Project-HTML-CSS-JS
-
-# Open in browser
-open index.html
-```
-
-## Author
-
-**Dawid Olko**
-- GitHub: https://github.com/dawidolko
-
-## License
-
-This project is licensed under the MIT License - see the LICENSE file for details.
+- [[Getting Started|Getting-Started]]
+- [[Architecture]]
+- [[Deployment]]
+- [[FAQ]]
+- [[Support]]
