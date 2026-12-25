@@ -1,5 +1,7 @@
 # WidgetMart
 
+![WidgetMart: a picture of the project above a band with its logo, its name and projekt2.dawidolko.pl](https://raw.githubusercontent.com/wiki/dawidolko/WidgetMart-Project-HTML-CSS-JS/images/banner.jpg)
+
 WidgetMart is a responsive shop front built with plain HTML, CSS and JavaScript, with no framework and no backend. It was made as a university project for an internet technologies course: the cart, theme, cookie consent, appointment time and weather search history are all kept in the browser's `localStorage`.
 
 **Live demo:** https://projekt2.dawidolko.pl
@@ -14,6 +16,10 @@ WidgetMart is a responsive shop front built with plain HTML, CSS and JavaScript,
 - Live clock and an appointment-time picker that remembers the chosen time
 - Cookie banner that stays dismissed, animated logo
 - Accessibility panel (text size, contrast, font, motion) on every page
+
+![Section one (gallery)](https://raw.githubusercontent.com/dawidolko/WidgetMart-Project-HTML-CSS-JS/main/img/description/photo5.webp)
+
+![Third section (slider)](https://raw.githubusercontent.com/dawidolko/WidgetMart-Project-HTML-CSS-JS/main/img/description/photo8.webp)
 
 ## Tech stack
 
